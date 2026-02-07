@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "18318592799",
+    "project_id": "qrprescriptionapp",
+    "storage_bucket": "qrprescriptionapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:18318592799:android:c6e1584d797786909c3e2a",
+        "android_client_info": {
+          "package_name": "com.example.qrprescriptionapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBusilevRIN_MZu3ByTwGzI8ev-mkryk3k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
